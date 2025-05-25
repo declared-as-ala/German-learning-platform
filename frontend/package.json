@@ -3,9 +3,9 @@
   "private": true,
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "dev": "ng serve",
-    "build": "ng build"
+    "start": "node init && ng serve",
+    "dev": "node init && ng serve",
+    "build": "node init && ng build"
   },
   "dependencies": {
     "@angular/animations": "^19.2.0",
